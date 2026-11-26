@@ -239,7 +239,7 @@
                         </Grid.RowDefinitions>
 
                         <TextBlock Grid.Row="0" Text="NRP *" Style="{StaticResource LabelText}"/>
-                        <TextBox Grid.Row="0" Grid.Column="1" MaxLength="20"
+                        <TextBox Grid.Row="0" Grid.Column="1" MaxLength="10"
                             Text="{Binding FormStudent.NRP,
                                    UpdateSourceTrigger=PropertyChanged}"/>
 
